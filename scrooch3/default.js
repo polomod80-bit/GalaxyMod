@@ -1,5 +1,5 @@
 (async () => {
-    const DEFAULT_SB3_URL = "https://cattymod.app/assets/default.sb3";
+    const DEFAULT_SB3_URL = "https://polomod80-bit.github.io/GalaxyMod/assets/Galaxy%20Sprite.sb3";
 
     // Wait for VM helper
     const waitForVM = () => new Promise(resolve => {
