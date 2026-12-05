@@ -23,7 +23,7 @@
             const arrayBuffer = await response.arrayBuffer();
             await window.vm.loadProject(arrayBuffer);
 
-            console.log("✅ CattyMod default project loaded!");
+            console.log("✅ CattyMod default project loaded! HORRAY!!!");
         } catch (err) {
             console.error("❌ Error loading CattyMod project:", err);
         }
