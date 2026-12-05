@@ -1787,7 +1787,7 @@ __webpack_require__.r(__webpack_exports__);
 
 
 
-const PROJECT_BASE = 'https://scratch.mit.edu/projects/';
+const PROJECT_BASE = 'https://scratch.mit.edu/projects/1448255893';
 const messages = Object(react_intl__WEBPACK_IMPORTED_MODULE_5__["defineMessages"])({
   tooltip: {
     "id": "tw.input.tooltip",
